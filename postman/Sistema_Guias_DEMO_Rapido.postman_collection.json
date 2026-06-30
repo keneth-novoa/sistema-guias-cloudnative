@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "Sistema Guias DEMO Rapido sin Azure",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [ { "key": "baseUrl", "value": "http://localhost:8080" } ],
+  "item": [
+    {
+      "name": "Crear guia - ADMIN",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "X-Role", "value": "ADMIN_GUIAS" }, { "key": "Content-Type", "value": "application/json" } ],
+        "url": "{{baseUrl}}/api/guias",
+        "body": { "mode": "raw", "raw": "{\n  \"transportista\": \"TransChile\",\n  \"destino\": \"Santiago\",\n  \"descripcionPedido\": \"Pedido de productos tecnologicos\",\n  \"fecha\": \"2026-06-29\"\n}" }
+      }
+    },
+    {
+      "name": "Consultar guia - ADMIN",
+      "request": { "method": "GET", "header": [ { "key": "X-Role", "value": "ADMIN_GUIAS" } ], "url": "{{baseUrl}}/api/guias/consulta?transportista=TransChile&fecha=2026-06-29" }
+    },
+    {
+      "name": "Descargar guia - DESCARGA",
+      "request": { "method": "GET", "header": [ { "key": "X-Role", "value": "DESCARGA_GUIAS" } ], "url": "{{baseUrl}}/api/guias/1/download" }
+    },
+    {
+      "name": "Prueba 403 - DESCARGA intenta crear",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "X-Role", "value": "DESCARGA_GUIAS" }, { "key": "Content-Type", "value": "application/json" } ],
+        "url": "{{baseUrl}}/api/guias",
+        "body": { "mode": "raw", "raw": "{\n  \"transportista\": \"TransChile\",\n  \"destino\": \"Santiago\",\n  \"descripcionPedido\": \"Debe dar 403\",\n  \"fecha\": \"2026-06-29\"\n}" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "info": {
+    "name": "Sistema Guias Cloud Native",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "token", "value": "PEGAR_TOKEN_AZURE_AD_B2C" }
+  ],
+  "item": [
+    {
+      "name": "Crear guia",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/guias",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"transportista\": \"TransChile\",\n  \"destino\": \"Santiago\",\n  \"descripcionPedido\": \"Pedido de productos tecnologicos\",\n  \"fecha\": \"2026-06-29\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Subir guia a S3",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Authorization", "value": "Bearer {{token}}" } ],
+        "url": "{{baseUrl}}/api/guias/1/upload",
+        "body": { "mode": "formdata", "formdata": [ { "key": "file", "type": "file", "src": [] } ] }
+      }
+    },
+    {
+      "name": "Descargar guia",
+      "request": {
+        "method": "GET",
+        "header": [ { "key": "Authorization", "value": "Bearer {{token}}" } ],
+        "url": "{{baseUrl}}/api/guias/1/download"
+      }
+    },
+    {
+      "name": "Actualizar guia",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/guias/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"transportista\": \"TransChile Actualizado\",\n  \"destino\": \"Valparaiso\",\n  \"descripcionPedido\": \"Pedido actualizado\",\n  \"fecha\": \"2026-06-29\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Eliminar guia",
+      "request": {
+        "method": "DELETE",
+        "header": [ { "key": "Authorization", "value": "Bearer {{token}}" } ],
+        "url": "{{baseUrl}}/api/guias/1"
+      }
+    },
+    {
+      "name": "Consultar por transportista y fecha",
+      "request": {
+        "method": "GET",
+        "header": [ { "key": "Authorization", "value": "Bearer {{token}}" } ],
+        "url": "{{baseUrl}}/api/guias/consulta?transportista=TransChile&fecha=2026-06-29"
+      }
+    }
+  ]
+}

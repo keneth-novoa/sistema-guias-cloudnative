@@ -1,0 +1,10 @@
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\config\AwsConfig.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\config\DemoSecurityConfig.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\config\SecurityConfig.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\controller\GuiaController.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\dto\GuiaRequest.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\model\GuiaDespacho.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\repository\GuiaRepository.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\service\GuiaService.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\service\S3Service.java
+C:\Users\there\Downloads\ENTREGA_SEMANA_6_KENETH\sistema-guias-cloudnative-listo\sistema-guias-cloudnative\src\main\java\com\duoc\sistemaguias\SistemaGuiasApplication.java

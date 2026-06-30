@@ -1,0 +1,12 @@
+services:
+  sistema-guias:
+    build: .
+    container_name: sistema-guias
+    ports:
+      - "8080:8080"
+    environment:
+      AZURE_ISSUER_URI: "https://REEMPLAZAR_TENANT.b2clogin.com/REEMPLAZAR_TENANT.onmicrosoft.com/B2C_1_signupsignin/v2.0/"
+      AWS_REGION: "us-east-1"
+      AWS_S3_BUCKET: "REEMPLAZAR_BUCKET_S3"
+      AWS_ACCESS_KEY_ID: "REEMPLAZAR_ACCESS_KEY"
+      AWS_SECRET_ACCESS_KEY: "REEMPLAZAR_SECRET_KEY"

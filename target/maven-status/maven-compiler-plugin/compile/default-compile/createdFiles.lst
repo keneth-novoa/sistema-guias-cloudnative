@@ -1,0 +1,11 @@
+com\duoc\sistemaguias\SistemaGuiasApplication.class
+com\duoc\sistemaguias\repository\GuiaRepository.class
+com\duoc\sistemaguias\config\AwsConfig.class
+com\duoc\sistemaguias\service\S3Service.class
+com\duoc\sistemaguias\config\DemoSecurityConfig$DemoRoleFilter.class
+com\duoc\sistemaguias\config\DemoSecurityConfig.class
+com\duoc\sistemaguias\dto\GuiaRequest.class
+com\duoc\sistemaguias\service\GuiaService.class
+com\duoc\sistemaguias\controller\GuiaController.class
+com\duoc\sistemaguias\model\GuiaDespacho.class
+com\duoc\sistemaguias\config\SecurityConfig.class
